@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pad: 20px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --pad: 48px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #0d0d0d;
+}
+
+body {
+  background: #0d0d0d;
+  color: #fff;
+  font-family: var(--font-sans);
+  font-weight: 300;
+  overflow-x: hidden;
+  min-height: 100dvh;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+*:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+@layer components {
+  .shell {
+    @apply relative mx-auto my-0 overflow-clip bg-bg border border-line md:my-6 md:rounded-shell;
+    max-width: 1400px;
+  }
+
+  .inner {
+    @apply relative mx-auto w-full max-w-content;
+    padding-inline: var(--pad);
+  }
+
+  .label {
+    @apply font-mono text-[12px] font-bold tracking-wide text-white;
+  }
+
+  .body-copy {
+    @apply text-[14px] leading-relaxed text-mute md:text-[16px];
+  }
+
+  .body-copy em {
+    @apply text-white;
+  }
+
+  .tag {
+    @apply inline-flex min-h-[20px] items-center rounded-full border border-line px-2 py-2 font-mono text-[11px] tracking-wider text-white md:text-[12px];
+  }
+
+  .pill {
+    @apply inline-flex min-h-[44px] items-center gap-2 rounded-full border border-line px-4 text-[12px] italic text-mute transition-colors duration-200 hover:bg-hi hover:text-bg md:min-h-[40px];
+  }
+
+  .btn-white {
+    @apply inline-flex min-h-[44px] items-center justify-center rounded-full bg-hi px-8 text-[13px] italic text-bg transition-transform duration-200 hover:scale-[1.03];
+  }
+
+  .card {
+    @apply rounded-card border border-line transition-colors duration-200 hover:border-white/40;
+  }
+
+  .section-title {
+    @apply text-right font-mono text-title font-semibold;
+  }
+}
+
+.work-row {
+  position: relative;
+  isolation: isolate;
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20'><path d='M2 2l14 6-6 2-2 6z' fill='black' stroke='white'/></svg>") 2 2, pointer;
+}
+
+.work-row::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #f5f5f5;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform .35s ease;
+  z-index: -1;
+}
+
+.work-row[data-active='true']::before {
+  transform: scaleY(1);
+}
+
+.work-row[data-active='true'] {
+  color: #111;
+}
+
+.work-row[data-active='true'] .sub {
+  color: rgba(17, 17, 17, .6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
