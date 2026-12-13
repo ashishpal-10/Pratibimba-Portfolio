@@ -24,11 +24,9 @@ const en = {
   social: {
     github: "Github",
     linkedin: "Linkedin",
-    telegram: "Telegram",
-    facebook: "Facebook",
     instagram: "Instagram",
     x: "X",
-    whatsapp: "WhatsApp",
+    // whatsapp: "WhatsApp",
     email: "E-mail",
   },
 
@@ -46,6 +44,7 @@ projects: {
   prev: "Previous project",
   next: "Next project",
   goto: "Go to project",
+  see:"View Live",
   items: [
     {
       id: "resume-rx-ai",
@@ -184,10 +183,6 @@ projects: {
     designed: "Designed with creativity",
     powered: "Powered by Next.js",
     role: "Full-Stack Developer",
-      Hobbie1:"Playing Chess",
-  Hobbie2:"Reading Books",
-  Hobbie3:"Browsing Web"
-    
   },
 };
 

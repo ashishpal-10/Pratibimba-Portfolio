@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useLang } from './LanguageProvider';
 
@@ -50,12 +50,7 @@ export function Header() {
           href="#top"
           className="inline-flex flex-col text-white hover:opacity-85 transition-opacity min-h-[44px] justify-center"
         >
-          {/* <span className="hidden nav:block text-[13px] leading-[1.3] font-normal">
-            {t.name}
-          </span>
-          <span className="hidden nav:block text-[13px] leading-[1.3] font-normal">
-            {t.name}
-          </span> */}
+          
           <span className="nav:block font-mono text-[14px] font-medium tracking-tight">
             {t.logo}
           </span>

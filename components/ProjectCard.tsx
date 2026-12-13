@@ -2,8 +2,8 @@
 import Image from "next/image";
 import { useLang } from "./LanguageProvider";
 import { Arrow } from "./Icons";
-import { Reveal, RepoLink } from "./Ui";
-import type { Dict } from "@/locales/en";
+import { Reveal, RepoLink, RoundArrow } from "./Ui";
+import type { Dict } from "@/data/en";
 type P = Dict["projects"]["items"][number];
 type Segments = P["paragraphs"][number];
 
@@ -70,11 +70,13 @@ export default function ProjectCard({ p, flip }: { p: P; flip: boolean }) {
                 </p>
               ))}
             </div>
+
             {p.githubUrl && (
               <div className="mt-6">
                 <RepoLink href={p.githubUrl} label={`GitHub: ${p.title}`} />
               </div>
             )}
+
           </div>
         </Reveal>
       </div>

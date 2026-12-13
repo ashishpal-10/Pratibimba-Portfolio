@@ -11,7 +11,7 @@ const config: Config = {
         title: ['clamp(36px, 7vw, 80px)', { lineHeight: '1.05' }],
         giant: ['clamp(44px, 10vw, 130px)', { lineHeight: '1' }]
       },
-      borderRadius: { card: '24px', shell: '32px' },
+      borderRadius: { card: '24px' },
       maxWidth: { content: '1200px' }
     }
   },

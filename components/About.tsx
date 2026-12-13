@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { skills } from "@/data";
 import { useLang } from "./LanguageProvider";
-import { Circle, Reveal, RepoLink } from "./Ui";
+import { Reveal, RepoLink } from "./Ui";
 import Rich from "./Rich";
 import SkillCard from "./SkillCard";
 export default function About() {
@@ -13,7 +13,6 @@ export default function About() {
       aria-labelledby="about-h"
       className="relative mt-32 md:mt-40"
     >
-      {/* <Circle className="-right-40 top-0 h-[520px] w-[520px] md:right-[8%]" /> */}
       <div className="inner">
         <Reveal className="grid gap-6 md:grid-cols-2 md:gap-0">
           <h2 id="about-h" className="label md:pt-1">
@@ -37,7 +36,7 @@ export default function About() {
               className="md:col-span-1 col-span-1"
             />
             <div className="flex items-center justify-center">
-              <RepoLink href="https://github.com/" label="GitHub" />
+              <RepoLink href="https://github.com/ashishpal-10" label="GitHub" />
             </div>
             <SkillCard
               title="Back-end"
@@ -50,6 +49,13 @@ export default function About() {
               </span>
             </p>
             <SkillCard title="DevOps" items={skills.devops} />
+             <SkillCard title="Hobbies" items={skills.Hobbies} className="col-span-2" />
+
+             <SkillCard
+              title="Current Learning"
+              items={skills.curLearn}
+              // className="md:col-span-1 col-span-1"
+            />
           </div>
           <Reveal className="order-1 md:order-2 md:justify-self-end">
             <div className="relative aspect-[270/325] w-full overflow-hidden rounded-card md:w-[370px]">

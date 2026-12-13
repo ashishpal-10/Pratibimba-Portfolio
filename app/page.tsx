@@ -1,6 +1,5 @@
 'use client';
 
-import React from 'react';
 import About from '@/components/About';
 import Contacts from '@/components/Contacts';
 import Header from '@/components/Header';
