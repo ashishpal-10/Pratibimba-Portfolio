@@ -17,6 +17,7 @@ export function Header() {
     { href: '#projects', label: t.nav.projects },
     
     { href: '#contacts', label: t.nav.contacts },
+    // {href:'https://drive.google.com/file/d/13S35f03KOzPh2H1GdcSDQymBVStBdMpy/view ',label:t.nav.resume}
   ];
 
   useEffect(() => {
@@ -51,7 +52,7 @@ export function Header() {
           className="inline-flex flex-col text-white hover:opacity-85 transition-opacity min-h-[44px] justify-center"
         >
           
-          <span className="nav:block font-mono text-[14px] font-medium tracking-tight">
+          <span className="nav:block font-mono text-[18px] font-bold tracking-tight">
             {t.logo}
           </span>
         </a>
@@ -59,12 +60,12 @@ export function Header() {
         {/* Desktop Navigation */}
         <nav aria-label="Primary navigation" className="hidden nav:flex items-center gap-12 xl:gap-12">
           {navItems.map((item) => (
-            <a
+            <a 
               key={item.href}
               href={item.href}
-              className="text-[12px] text-[rgba(255,255,255,0.65)] hover:text-white transition-colors duration-200 py-2"
+              className="text-[14px] text-[rgba(255,255,255,0.65)] font-medium hover:text-white transition-colors duration-200 py-2"
             >
-              {item.label}
+              {item.label }
             </a>
           ))}
         </nav>

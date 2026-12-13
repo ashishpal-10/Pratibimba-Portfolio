@@ -5,7 +5,7 @@ import { useLang } from "./LanguageProvider";
 export default function SocialLinks() {
   const { t } = useLang();
   return (
-    <ul className="flex flex-wrap gap-x-2 gap-y-3 md:justify-between">
+    <ul className="flex flex-wrap gap-x-2 gap-y-3 md:justify-around">
       {socials.map((s) => (
         <li key={s.key}>
           <a href={s.href} target="_blank" rel="noreferrer" className="pill">

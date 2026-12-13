@@ -8,6 +8,7 @@ const en = {
     about: "About",
     projects: "Projects",
     contacts: "Contacts",
+    resume:"Resume"
   },
 
   menu: "Menu",
@@ -26,8 +27,8 @@ const en = {
     linkedin: "Linkedin",
     instagram: "Instagram",
     x: "X",
-    // whatsapp: "WhatsApp",
     email: "E-mail",
+    resume:"Resume"
   },
 
   about: {

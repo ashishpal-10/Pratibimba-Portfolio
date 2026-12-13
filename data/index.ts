@@ -3,6 +3,7 @@ export const socials = [
   { key: "linkedin", href: "https://linkedin.com/" },
   { key: "instagram", href: "https://instagram.com/" },
   { key: "x", href: "https://x.com/" },
+  { key: "resume", href: "#" },
 ] as const;
 
 export type SocialKey =
@@ -11,7 +12,8 @@ export type SocialKey =
   | "instagram"
   | "x"
   | "whatsapp"
-  | "email";
+  | "email"
+  | "resume";
 
 export const skills = {
   frontend: [

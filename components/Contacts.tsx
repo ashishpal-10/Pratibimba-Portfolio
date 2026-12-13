@@ -20,23 +20,7 @@ export default function Contacts() {
       <div className="inner">
         <Reveal>
           <h2 className="label">... {c.label} ...</h2>
-          
-          {/* <nav aria-label="Footer" className="mt-6 flex gap-5 text-[12px]">
-            {(
-              [
-                ["top", "main"],
-                ["about", "about"],
-                ["projects", "projects"],
-              ] as const
-            ).map(([id, k]) => (
-              <a key={id} href={`#${id}`} className="hover:text-white/70">
-                {t.nav[k]}
-              </a>
-            ))}
-          </nav> */}
-          {/* <span className="label pb-3 font-sans text-[11px] font-light leading-tight text-mute">want to build something, or just say hi?</span> */}
-
-            
+                
           <div className="flex items-start justify-evenly  gap-4 scale-x-10">
             <div className="card mt-5 inline-block min-w-[210px] p-5">
               <p className="text-[16px]">{c.site}</p>
