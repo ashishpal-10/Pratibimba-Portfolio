@@ -66,10 +66,16 @@ export default function Contacts() {
             ))}
           </ul>
         </Reveal>
-            
+
       </div>
 
-      
+     <div className="inner mt-10 border-t border-white/10 pt-6 text-center">
+        <p className="font-mono text-[11px] tracking-wider text-mute">
+          © {new Date().getFullYear()} Ashish Pal. All rights reserved.
+        </p>
+      </div>
+
+    
     </footer>
   );
 }
