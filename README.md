@@ -1,11 +1,5 @@
 # Pratibimba — Personal Portfolio
 
-\<p align="center">   \<strong>A Reflection of My Creativity, Skills & Journey.\</strong> \</p>
-
-\<p align="center">   A modern, responsive personal portfolio showcasing my projects, technical skills, experience, and passion for building meaningful digital experiences. \</p>
-
-
-
 ## ✨ About the Project
 
 **Pratibimba** (प्रतिबिम्ब) is a Sanskrit word meaning **Reflection**.
