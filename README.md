@@ -36,19 +36,7 @@ npm run dev
 
 ### 5. Open in your browser
 
-Visit:
 
-```text
-http://localhost:3000
-```
-
-## 📸 Screenshots
-
-Add your portfolio screenshots here.
-
-```md
-![Portfolio Preview](public/img/portfolio-preview.png)
-```
 
 ## 🌐 Connect With Me
 
