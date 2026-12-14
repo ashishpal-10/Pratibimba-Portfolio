@@ -2,6 +2,7 @@
 const en = {
   name: "Ashish Pal",
   logo: "@ashish-10.dev",
+  // logo: "Pratibimba - [Modern Portfolio]",
 
   nav: {
     main: "Main",

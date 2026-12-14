@@ -42,7 +42,7 @@ export function Header() {
       {/* Decorative circle framing language switcher on desktop */}
       <div
         aria-hidden="true"
-        className="pointer-events-none hidden nav:block absolute -top-10 -right-14 w-[180px] h-[180px] rounded-full border border-white/[0.12]"
+        className="pointer-events-none hidden "
       />
 
       <div className="flex items-center justify-between gap-4">
@@ -52,7 +52,7 @@ export function Header() {
           className="inline-flex flex-col text-white hover:opacity-85 transition-opacity min-h-[44px] justify-center"
         >
           
-          <span className="nav:block font-mono text-[18px] font-bold tracking-tight">
+          <span className="nav:block font-mono text-[18px] font-medium tracking-tight sm:text-[15px]">
             {t.logo}
           </span>
         </a>

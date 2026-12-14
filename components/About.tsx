@@ -49,14 +49,10 @@ export default function About() {
               </span>
             </p>
             <SkillCard title="DevOps" items={skills.devops} />
-             <SkillCard title="Hobbies" items={skills.Hobbies} className="col-span-2" />
-
-             <SkillCard
-              title="Current Learning"
-              items={skills.curLearn}
-              // className="md:col-span-1 col-span-1"
-            />
+            
+           
           </div>
+          
           <Reveal className="order-1 md:order-2 md:justify-self-end">
             <div className="relative aspect-[270/325] w-full overflow-hidden rounded-card md:w-[370px]">
               <Image
@@ -68,7 +64,13 @@ export default function About() {
               />
             </div>
           </Reveal>
+
         </div>
+
+         <div className=" flex items-center justify-evenly gap-10 mt-10 w-[80%]">
+             <SkillCard title="Hobbies" items={skills.Hobbies} className="col-span-2 " />
+             <SkillCard title="Exploring" items={skills.curLearn} />
+              </div>
       </div>
     </section>
   );
